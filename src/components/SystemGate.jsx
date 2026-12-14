@@ -4,9 +4,11 @@ import { useCallback, useEffect, useLayoutEffect, useState } from "react";
 import axios from "axios";
 import { useTranslations } from "next-intl";
 
+import { supportUrl } from "@/lib/supportUrl.mjs";
 import { fetchStatus, installSuspendInterceptor } from "@/lib/systemStatus.mjs";
 
 const SYSTEM_STATUS_URL = `${process.env.NEXT_PUBLIC_API_LINK}/v1/api/system-status`;
+const SUPPORT_URL = supportUrl(process.env.NEXT_PUBLIC_SUPPORT_URL);
 const RECHECK_MS = 60 * 1000;
 // useLayoutEffect warns during server rendering
 const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -40,9 +42,9 @@ const SystemGate = ({ children }) => {
 		<main className="flex flex-col items-center justify-center gap-3 h-dvh px-6 text-center" role="alert">
 			<h1 className="text-xl font-semibold">{t("systemSuspendedTitle")}</h1>
 			<p className="text-gray-500">{t("systemSuspendedBody")}</p>
-			<button type="button" onClick={check} className="px-5 py-2 mt-3 border rounded-md">
-				{t("systemSuspendedRetry")}
-			</button>
+			<a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer" className="underline">
+				{t("systemSuspendedContact")}
+			</a>
 		</main>
 	);
 };

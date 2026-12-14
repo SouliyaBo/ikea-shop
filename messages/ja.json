@@ -199,7 +199,7 @@
 	"status": "ステータス",
 	"cancelledAmount": "キャンセル金額",
 	"orderCancelledReorder": "この注文はキャンセルされました。再度注文される場合は新しい注文を行ってください",
-	"systemSuspendedTitle": "サービスは一時的に利用できません",
-	"systemSuspendedBody": "しばらくしてからもう一度お試しください。",
-	"systemSuspendedRetry": "再試行"
+	"systemSuspendedTitle": "現在サービスをご利用いただけません",
+	"systemSuspendedBody": "残高や未処理のお手続きに関するお問い合わせ",
+	"systemSuspendedContact": "LINEで問い合わせる"
 }

@@ -199,7 +199,7 @@
 	"status": "Status",
 	"cancelledAmount": "Avbrutet belopp",
 	"orderCancelledReorder": "Denna beställning har avbrutits. Om du vill beställa igen, gör en ny beställning",
-	"systemSuspendedTitle": "Tjänsten är tillfälligt otillgänglig",
-	"systemSuspendedBody": "Försök igen senare.",
-	"systemSuspendedRetry": "Försök igen"
+	"systemSuspendedTitle": "Tjänsten är inte tillgänglig just nu",
+	"systemSuspendedBody": "För frågor om ditt saldo eller pågående ärenden",
+	"systemSuspendedContact": "Kontakta oss via LINE"
 }

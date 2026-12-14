@@ -95,7 +95,7 @@
 	"operationSuccessful": "ການດຳເນີນການສຳເລັດ",
 	"pleaseTryAgain": "ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
 	"pleaseEnter": "ກະລຸນາປ້ອນ",
-	"systemSuspendedTitle": "ລະບົບປິດໃຫ້ບໍລິການຊົ່ວຄາວ",
-	"systemSuspendedBody": "ກະລຸນາລອງໃໝ່ພາຍຫຼັງ",
-	"systemSuspendedRetry": "ລອງໃໝ່"
+	"systemSuspendedTitle": "ຂະນະນີ້ລະບົບບໍ່ພ້ອມໃຫ້ບໍລິການ",
+	"systemSuspendedBody": "ສອບຖາມຍອດເງິນ ຫຼື ລາຍການຄ້າງ",
+	"systemSuspendedContact": "ຕິດຕໍ່ທາງ LINE"
 }

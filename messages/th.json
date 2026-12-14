@@ -225,7 +225,7 @@
 	"status": "สถานะ",
 	"cancelledAmount": "ยอดที่ยกเลิก",
 	"orderCancelledReorder": "คำสั่งซื้อนี้ถูกยกเลิกแล้ว หากต้องการสั่งซื้อใหม่กรุณาทำรายการใหม่",
-	"systemSuspendedTitle": "ระบบปิดให้บริการชั่วคราว",
-	"systemSuspendedBody": "กรุณาลองใหม่ภายหลัง",
-	"systemSuspendedRetry": "ลองใหม่"
+	"systemSuspendedTitle": "ขณะนี้ระบบไม่พร้อมให้บริการ",
+	"systemSuspendedBody": "สอบถามยอดเงินหรือรายการค้าง",
+	"systemSuspendedContact": "ติดต่อทาง LINE"
 }
