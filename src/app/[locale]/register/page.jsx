@@ -378,7 +378,7 @@ function RegisterChild() {
 										? "border-red-500 "
 										: "border-gray-300 "
 										}appearance-none block w-full text-gray-700 border rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white`}
-									placeholder="Ikea Shop"
+									placeholder="POS SHOP"
 									id="memberShopName"
 									name="memberShopName"
 								/>

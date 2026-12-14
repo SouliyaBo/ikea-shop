@@ -15,30 +15,30 @@ const notoSanLao = Noto_Sans_Lao({ subsets: ["lao"] });
 
 export const metadata = {
 	title: {
-		default: "IKEA Shopping",
-		template: "%s | IKEA Shopping",
+		default: "POS SHOP",
+		template: "%s | POS SHOP",
 	},
 	appleWebApp: {
 		capable: true,
 		statusBarStyle: 'default',
-		title: 'IKEA Shopping',
+		title: 'POS SHOP',
 	},
 	formatDetection: {
 		telephone: false,
 	},
 	openGraph: {
 		type: 'website',
-		siteName: 'IKEA Shopping',
-		title: 'IKEA Shop - Your Home Furniture Store',
-		description: 'Shop the best furniture and home accessories',
+		siteName: 'POS SHOP',
+		title: 'POS SHOP - Online Shopping',
+		description: 'Shop online with POS SHOP',
 	},
 	twitter: {
 		card: 'summary',
-		title: 'IKEA Shop - Your Home Furniture Store',
-		description: 'Shop the best furniture and home accessories',
+		title: 'POS SHOP - Online Shopping',
+		description: 'Shop online with POS SHOP',
 	},
 	viewport: {
-		themeColor: '#0051ba',
+		themeColor: '#08418f',
 		width: 'device-width',
 		initialScale: 1,
 		maximumScale: 1,
@@ -46,7 +46,7 @@ export const metadata = {
 	},
 	// description:
 	// 	"ຊື້-ຂາຍສິນຄ້າກັບ ດີທູຢູ ຊ໊ອບງ່າຍຈ່າຍສະດວກ ລາຄາກົງກັບໜ້າຮ້ານ ມີໂປຣໂມຊັ່ນຫຼາກຫຼາຍ ຮັບໂບນັດພິເສດ ນຳສິນຄ້າໄປຣີວິວຮັບຄອມມິດຊັ່ນສູງ ສ່ວນຫຼຸດພິເສດ ຮັບປະກັນສິນຄ້າ ລົງທະບຽນເປີດຮ້ານຄ້າຟຣີ ສະໝັກງ່າຍ-ອະນຸມັດໄວ ເງື່ອນໄຂບໍ່ຊັບຊ້ອນ.",
-	metadataBase: new URL("https://www.ikea-shop-online.com/"),
+	metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
 	// keywords: [
 	// 	"ctlh",
 	// 	"dee2u",
@@ -75,13 +75,13 @@ export default function LocaleLayout({ children, params: { locale } }) {
 		<html lang={locale}>
 			<head>
 				{/* PWA Meta Tags */}
-				<meta name="application-name" content="IKEA Shopping" />
+				<meta name="application-name" content="POS SHOP" />
 				<meta name="apple-mobile-web-app-capable" content="yes" />
 				<meta name="apple-mobile-web-app-status-bar-style" content="default" />
-				<meta name="apple-mobile-web-app-title" content="IKEA Shopping" />
+				<meta name="apple-mobile-web-app-title" content="POS SHOP" />
 				<meta name="mobile-web-app-capable" content="yes" />
 				<meta name="msapplication-config" content="/icons/browserconfig.xml" />
-				<meta name="msapplication-TileColor" content="#0051ba" />
+				<meta name="msapplication-TileColor" content="#08418f" />
 				<meta name="msapplication-tap-highlight" content="no" />
 
 				{/* Apple Touch Icons */}

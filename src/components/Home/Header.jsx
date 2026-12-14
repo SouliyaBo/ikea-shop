@@ -119,8 +119,8 @@ export default function Header() {
 			<div className="flex items-center w-full space-x-2">
 				<div className="w-[50px] h-[50px] relative overflow-hidden rounded-md ">
 					<Image
-						src={"/images/ikea.svg"}
-						alt="banner"
+						src={"/images/pos-shop.svg"}
+						alt="POS SHOP"
 						className="object-contain"
 						fill
 						unoptimized

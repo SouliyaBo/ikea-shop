@@ -199,7 +199,7 @@ export default function Cart() {
 						groupShopProducts?.map((shopProducts, index) => (
 							<div key={index} className="my-4 border-b">
 								<h2 className="px-4 text-xl font-bold">
-									{shopProducts?.[0]?.shop?.name || "Ikea Shop"}
+									{shopProducts?.[0]?.shop?.name || "POS SHOP"}
 								</h2>
 								{shopProducts?.map((item, itemIndex) => (
 									<div

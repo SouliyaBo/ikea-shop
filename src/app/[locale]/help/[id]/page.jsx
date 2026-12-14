@@ -128,7 +128,7 @@ export default function Help({ params }) {
 		{
 			id: 1,
 			question: "ลูกค้ามาจากที่ไหน?",
-			answer: "สวัสดีค่ะ ห้างสรรพสินค้าของเราเป็นบริษัทใหญ่ของประเทศสวีเดนและ IKEA มีสาขาทั่วโลกมากกว่า 460 สาขา ในกว่า 60 ประเทศทั่วโลก ในเครือของ IKEA SHOP และลูกค้าของเรามาจากห้างสรรพสินค้า IKEA SHOP เป็นหลัก",
+			answer: "สวัสดีค่ะ ลูกค้าของเรามาจากห้างสรรพสินค้า POS SHOP เป็นหลัก",
 			icon: Users,
 		},
 		{
@@ -207,18 +207,17 @@ export default function Help({ params }) {
 						<div className="flex items-center justify-center w-16 h-16 mx-auto mb-4 rounded-full shadow-lg bg-gradient-to-r from-red-500 to-pink-500">
 							<HelpCircle className="w-8 h-8 text-white" />
 						</div>
-						<h2 className="mb-2 text-2xl font-bold text-gray-800">ยินดีต้อนรับสู่ IKEA SHOP</h2>
+						<h2 className="mb-2 text-2xl font-bold text-gray-800">ยินดีต้อนรับสู่ POS SHOP</h2>
 						<p className="max-w-2xl mx-auto mb-4 leading-relaxed text-gray-600">
-							เราเป็นห้างสรรพสินค้าระดับโลกที่มีความร่วมมือกับผู้ผลิตทั่วโลก
+							เราเป็นห้างสรรพสินค้าที่มีความร่วมมือกับผู้ผลิต
 							คุณสามารถเปิดร้านในห้างของเราเพื่อช่วยผู้ผลิตจำหน่ายสินค้า
 							และได้รับค่าคอมมิชชั่น 20%-35% ของเงินต้นทุน
 						</p>
 						<div className="max-w-3xl mx-auto">
 							<div className="p-4 text-left border border-blue-200 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl">
-								<h3 className="mb-3 text-lg font-semibold text-blue-800">🏢 เกี่ยวกับ IKEA</h3>
+								<h3 className="mb-3 text-lg font-semibold text-blue-800">🏢 เกี่ยวกับ POS SHOP</h3>
 								<p className="mb-2 text-sm leading-relaxed text-blue-700">
-									สรรพสินค้าของเรามีความร่วมมือกับผู้ผลิตทั่วโลกและได้มีการเซ็นสัญญากัน
-									ลูกค้าของเรามาจากทั่วทุกมุมโลก มีสาขาทั่วโลกมากกว่า 460 สาขา ในกว่า 60 ประเทศ
+									สรรพสินค้าของเรามีความร่วมมือกับผู้ผลิตและได้มีการเซ็นสัญญากัน
 								</p>
 								<p className="text-sm leading-relaxed text-blue-700">
 									🎯 <strong>ข้อแตกต่างหลัก:</strong> คุณไม่จำเป็นต้องสต๊อกสินค้า ไม่ต้องแบกรับค่าใช้จ่ายใดๆ

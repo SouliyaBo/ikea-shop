@@ -22,7 +22,7 @@ export default function AnimateBanner() {
 				<div className="flex-col -translate-y-20 infotop flex-center">
 					<ShoppingBag size={60} />
 					<p>{t("recommendedProduct")}</p>
-					<small>Ikea</small>
+					<small>POS SHOP</small>
 				</div>
 			</div>
 		</div>
